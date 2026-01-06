@@ -19,7 +19,7 @@ node {
          * For this example, we're using a Volkswagen-type approach ;-) */
 
         app.inside {
-            sh 'echo "Tests passed"'
+            bat 'docker run --rm tejasdhake04/tejas echo Tests passed'
         }
     }
 
